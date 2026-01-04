@@ -23,7 +23,7 @@ MPISPPYPATH="${MPISPPYPATH:-${HOMEDIR}/Documents/Research/DLWFORKS/mpi-sppy-1}"
 
 INSTANCE_NAME="sslp_10_50_2000"
 MODULE="${MODULE:-${MPISPPYPATH}/examples/sslp/sslp}"
-MODARGS="${MODARGS:---instance-name=$INSTANCE_NAME --sslp-data-path=../../sslp_pysp}"
+MODARGS="${MODARGS:---instance-name=$INSTANCE_NAME --sslp-data-path=../sslp_pysp}"
 MPISPPY="${MPISPPY:-${MPISPPYPATH}/mpisppy/generic_cylinders.py}"
 RHO="${RHO:-1}"
 
