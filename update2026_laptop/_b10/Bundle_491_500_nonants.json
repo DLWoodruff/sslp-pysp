@@ -1,0 +1,27 @@
+{
+  "scenarioData": {
+    "name": "Bundle_491_500",
+    "scenProb": 0.005000000000000001
+  },
+  "treeData": {
+    "globalNodeCount": 1,
+    "nodes": {
+      "ROOT": {
+        "serialNumber": 0,
+        "condProb": 1.0,
+        "nonAnts": [
+          "Scenario491_FacilityOpen(1)",
+          "Scenario491_FacilityOpen(2)",
+          "Scenario491_FacilityOpen(3)",
+          "Scenario491_FacilityOpen(4)",
+          "Scenario491_FacilityOpen(5)",
+          "Scenario491_FacilityOpen(6)",
+          "Scenario491_FacilityOpen(7)",
+          "Scenario491_FacilityOpen(8)",
+          "Scenario491_FacilityOpen(9)",
+          "Scenario491_FacilityOpen(10)"
+        ]
+      }
+    }
+  }
+}

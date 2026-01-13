@@ -1,0 +1,27 @@
+{
+  "scenarioData": {
+    "name": "Bundle_351_360",
+    "scenProb": 0.005000000000000001
+  },
+  "treeData": {
+    "globalNodeCount": 1,
+    "nodes": {
+      "ROOT": {
+        "serialNumber": 0,
+        "condProb": 1.0,
+        "nonAnts": [
+          "Scenario351_FacilityOpen(1)",
+          "Scenario351_FacilityOpen(2)",
+          "Scenario351_FacilityOpen(3)",
+          "Scenario351_FacilityOpen(4)",
+          "Scenario351_FacilityOpen(5)",
+          "Scenario351_FacilityOpen(6)",
+          "Scenario351_FacilityOpen(7)",
+          "Scenario351_FacilityOpen(8)",
+          "Scenario351_FacilityOpen(9)",
+          "Scenario351_FacilityOpen(10)"
+        ]
+      }
+    }
+  }
+}
