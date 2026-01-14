@@ -1,4 +1,5 @@
 #!/bin/bash
+# A quick hack. Edit as needed.
 
 set -euo pipefail
 
@@ -14,14 +15,15 @@ export ME
 
 HOMEDIR="/home/${ME}"
 
-SPB=10  # scenarios per bundle
-MPSDIR="_b${SPB}"
+SPB=20  # scenarios per bundle
+NB=50   # number of scenarios after bundling EDIT THIS!!!!!
+MPSDIR="sslp_10_50_1000_b${SPB}_${NB}"
 
 # ---------------------- Paths, etc (customize via env vars) ------------------
 # edit this for your installation or, better, supply MPISPPYPATH
 MPISPPYPATH="${MPISPPYPATH:-${HOMEDIR}/Documents/Research/DLWFORKS/mpi-sppy-1}"
 
-INSTANCE_NAME="sslp_10_50_2000"
+INSTANCE_NAME="sslp_10_50_1000"
 MODULE="${MODULE:-${MPISPPYPATH}/examples/sslp/sslp}"
 MODARGS="${MODARGS:---instance-name=$INSTANCE_NAME --sslp-data-path=../sslp_pysp}"
 MPISPPY="${MPISPPY:-${MPISPPYPATH}/mpisppy/generic_cylinders.py}"
